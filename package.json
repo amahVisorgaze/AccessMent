@@ -1,0 +1,10 @@
+{
+  "name": "healthcare-api-assessment",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "start": "node index.js",
+    "submit": "node submit.js"
+  },
+  "dependencies": {}
+}
